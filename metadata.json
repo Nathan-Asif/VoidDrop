@@ -1,0 +1,6 @@
+{
+  "name": "Void Drop",
+  "description": "Zero-login encrypted text and file sharing using temporary alphanumeric codes backed by Google Drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
